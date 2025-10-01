@@ -1,9 +1,4 @@
-**Preparing README.md in markdown**
-
-The user likely wants a professional GitHub README in code format. I’ll ensure it’s well-organized with headings and content that fits GitHub's standards, using badges, features, installation instructions, usage examples, architecture, contribution guidelines, license, and contact info. I’ll add clear code blocks for sample commands. I'll avoid redundancy and keep everything concise, fitting the no-parentheses rule for headings. Let’s make it look polished yet functional, ready to copy into the README.md file without any unnecessary fluff.
-### Neuron
-
-**Neuron** — New generation hybrid social media app built for cross-platform mobile with a modern, modular codebase and an engaging user experience.
+**Neuron(ZeroZone):** New generation hybrid social media app built for cross-platform mobile with a modern, modular codebase and an engaging user experience.
 
 ---
 
@@ -54,8 +49,8 @@ Neuron is a cross-platform mobile social network built with React Native, Expo, 
 npm install -g expo-cli
 
 # Clone
-git clone https://github.com/yatesh12/ZeroZone.git
-cd ZeroZone
+git clone https://github.com/yatesh12/Neuron---New-Generation-Hybrid-Social-Media.git
+cd Neuron---New-Generation-Hybrid-Social-Media
 
 # Install dependencies
 npm install
@@ -130,11 +125,6 @@ export const FeedItem: React.FC<Props> = ({ id, author, content, imageUrl, onLik
 - Fork the repo, create a feature branch, and open a pull request with a clear description  
 - Follow the code style enforced by ESLint and Prettier  
 - Add tests for critical logic and document new components or APIs
-
----
-
-### License
-MIT License
 
 ---
 
