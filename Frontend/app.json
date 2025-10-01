@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "ExpoApp",
+    "slug": "ExpoApp",
+    "version": "1.0.0",
+    "permissions": ["CAMERA"],
+    "newArchEnabled": true,
+    "fonts": [
+      {
+        "asset": "@expo-google-fonts/oswald/Oswald_400Regular.ttf",
+        "fontFamily": "Oswald"
+      }
+    ]
+  }
+}
